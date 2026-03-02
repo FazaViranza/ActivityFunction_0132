@@ -19,3 +19,10 @@ void ProsedurOutput(float luas)
     cout << "Luas Ketupat : " << luas;
 }
 
+int main()
+{
+    float d1, d2, luas;  
+    ProsedurInputData(d1, d2);
+    luas = ProsedurHitungLuasBerparameter(d1, d2);
+    ProsedurOutput(luas);
+}
