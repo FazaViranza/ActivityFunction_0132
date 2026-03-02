@@ -18,3 +18,7 @@ int jumlah(int x, int y, int z){
     return x + y + z;
 }
 
+void output(){
+    cout << "Hasilnya : " << luasPersegi(panjang, lebar) << endl;
+}
+
