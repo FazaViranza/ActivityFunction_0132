@@ -25,5 +25,5 @@ void output(){
 int main(){
     input();
     output();
-    cout << "Hasil penjumlahan : " << jumlah(panjang, lebar, luasPersegi(panjang, lebar));
+    cout << "Hasil penjumlahan : " << jumlah(3,2,7);
 }
