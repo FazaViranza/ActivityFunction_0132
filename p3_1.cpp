@@ -17,3 +17,8 @@ float HitungLuasBerparameter(float d1, float d2)
 void ProsedurOutput(){ 
     cout << "Luas Ketupat : " << HitungLuasBerparameter(d1, d2); 
 }
+
+int main(){
+    ProsedurInputData(); 
+    ProsedurOutput();
+}
